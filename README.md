@@ -1,3 +1,7 @@
+> **This is a maintained continuation of the discontinued https://github.com/compulim/vscode-ipaddress.**  
+
+---
+
 # IP address extension for Visual Studio Code
 
 This Visual Studio Code extension helps you to easily view your current IP address from status bar and inserts one into your text, including both IPv4, IPv6, and public IP addresses across multiple active network interfaces.
