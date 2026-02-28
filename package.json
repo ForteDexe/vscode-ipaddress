@@ -1,0 +1,65 @@
+{
+  "name": "vscode-ipaddress",
+  "displayName": "IP Address",
+  "description": "Shows IP addresses in status bar and inserts into your text",
+  "version": "1.0.0",
+  "publisher": "forted",
+  "engines": {
+    "vscode": "^1.11.0"
+  },
+  "icon": "icon.png",
+  "galleryBanner.color": "#0D5CAB",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/forted/vscode-ipaddress.git"
+  },
+  "bugs": "https://github.com/forted/vscode-ipaddress/issues/",
+  "homepage": "https://github.com/forted/vscode-ipaddress/blob/master/README.md",
+  "keywords": [
+    "ip address",
+    "ipv4",
+    "ipv6"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ipAddress.insertIPAddress",
+        "title": "Insert IP Address"
+      }
+    ],
+    "configuration": {
+      "title": "IP Address",
+      "properties": {
+        "vscode-ipaddress.defaultIndex": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "description": "The index of the IP address to show by default (0-based)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "postinstall": "node ./node_modules/vscode/bin/install",
+    "test": "node ./node_modules/vscode/bin/test"
+  },
+  "devDependencies": {
+    "typescript": "^2.0.3",
+    "vscode": "^1.0.0",
+    "mocha": "^2.3.3",
+    "eslint": "^3.6.0",
+    "@types/node": "^6.0.40",
+    "@types/mocha": "^2.2.32"
+  },
+  "dependencies": {
+    "immutable": "^3.7.6",
+    "public-ip": "^2.3.3"
+  }
+}
