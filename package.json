@@ -2,8 +2,8 @@
   "name": "vscode-ipaddress",
   "displayName": "IP Address",
   "description": "Shows IP addresses in status bar and inserts into your text",
-  "version": "1.0.0",
-  "publisher": "forted",
+  "version": "2.0.0",
+  "publisher": "ForteDexe",
   "engines": {
     "vscode": "^1.11.0"
   },
@@ -11,10 +11,10 @@
   "galleryBanner.color": "#0D5CAB",
   "repository": {
     "type": "git",
-    "url": "https://github.com/forted/vscode-ipaddress.git"
+    "url": "https://github.com/ForteDexe/vscode-ipaddress.git"
   },
-  "bugs": "https://github.com/forted/vscode-ipaddress/issues/",
-  "homepage": "https://github.com/forted/vscode-ipaddress/blob/master/README.md",
+  "bugs": "https://github.com/ForteDexe/vscode-ipaddress/issues/",
+  "homepage": "https://github.com/ForteDexe/vscode-ipaddress/blob/master/README.md",
   "keywords": [
     "ip address",
     "ipv4",

@@ -8,6 +8,7 @@ conda activate .\.conda
 npm install -g @vscode/vsce
 npm install
 ```
+### BUILD
 ```
 vsce package
 ```

@@ -2,9 +2,9 @@
 
 This Visual Studio Code extension helps you to easily view your current IP address from status bar and inserts one into your text, including both IPv4, IPv6, and public IP addresses across multiple active network interfaces.
 
-![Demo showing how IP address show on status bar](https://raw.githubusercontent.com/compulim/vscode-ipaddress/master/demo-status-bar.gif)
+![Demo showing how IP address show on status bar](https://raw.githubusercontent.com/ForteDexe/vscode-ipaddress/master/demo-status-bar.gif)
 
-![Demo showing how insert IP address works](https://raw.githubusercontent.com/compulim/vscode-ipaddress/master/demo-insert.gif)
+![Demo showing how insert IP address works](https://raw.githubusercontent.com/ForteDexe/vscode-ipaddress/master/demo-insert.gif)
 
 ## Usage
 
@@ -40,15 +40,9 @@ The index is 0-based, corresponding to the order of IP addresses as they appear 
 
 ## Change log
 
+* 2.0.0 (2026-02-28)
+  * Add default index
 * 1.0.0 (2017-04-15)
   * [public ip] Get public IP address from OpenDNS (via [`check-ip`](https://www.npmjs.com/package/public-ip))
   * [vscode] Updated `^1.11.0`
 * 0.0.1 (2016-02-24): First public release
-
-## Contributions
-
-Love this extension? [Star](https://github.com/compulim/vscode-ipaddress/stargazers) us!
-
-Want to make this extension even more awesome? [Send us your wish](https://github.com/compulim/vscode-ipaddress/issues/new/).
-
-Hate how it is working? [File an issue](https://github.com/compulim/vscode-ipaddress/issues/new/) to us.
